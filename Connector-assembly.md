@@ -1,4 +1,4 @@
-Order of operations:
+## Order of operations:
 
 1. **Balanced Output Jack**: pins 1/2/3 = Brown(GND)/Red(HOT)/Orange(COLD), 40mm flat cable, tin the PCB side, and insert RED/BROWN/ORANGE into PCB pins 1/2/3 respectively
 2. **Music/Voice Out**: pins 1/2/3 = Brown(GND/Sleeve)/Red(Tip)/Orange(Ring), 70mm flat cable, tin both ends, and insert ORANGE/RED/BROWN into PCB pins 1/2/3 respectively
@@ -19,3 +19,10 @@ Order of operations:
 8. **Install black base**
    - Uses M2.5 screws
 9. **Test**
+
+## HINTS:
+1. Use a cutting tool (flush cutter or xacto knife) to separate the ribbon cable into 3-wire (Brown/Red/Orange, Yellow/Green/Blue) and 2-wire (Black/White) sections.
+2. Cut the ribbon cable sections to length as per the above instructions.  Per device, you'll need: B/R/O (1 * 4cm, 2 * 5cm, 1 * 7cm), B/W (1 * 5.5cm), and Y/G/B (1 * 5cm).
+3. With an xacto knife or razor blade, score each end of each short cable (both sides), and use a pliers to pull the insulation straight off the end.  This should give a clean insulation break on each end of each of the wires.
+4. Tin, if desired.
+5. Further part the individual wires using the xacto knife or flush cutter, to make them easier to wire to the jacks.
