@@ -23,6 +23,6 @@
 ## HINTS:
 1. Use a cutting tool (flush cutter or xacto knife) to separate the ribbon cable into 3-wire (Brown/Red/Orange, Yellow/Green/Blue) and 2-wire (Black/White) sections.
 2. Cut the ribbon cable sections to length as per the above instructions.  Per device, you'll need: B/R/O (1 * 4cm, 2 * 5cm, 1 * 7cm), B/W (1 * 5.5cm), and Y/G/B (1 * 5cm).
-3. With an xacto knife or razor blade, score each end of each short cable (both sides), and use a pliers to pull the insulation straight off the end.  This should give a clean insulation break on each end of each of the wires.
-4. Tin, if desired.
+3. An xacto knife or razor blade can be used to score each end of each short cable (both sides).  However, a small nail clipper works well, too, and it scores both sides at the same time, without cutting the stranded wire inside.  Then, use a pliers (with horizontal grooves on the jaws to get a good grip, not the smooth-jawed kind) to pull the insulation straight off the end.  In my experience, this gives a very clean insulation break on each end of each of the wires.
+4. Tin, if desired.  (NOTE: I've stopped doing any tinning at all, because it doesn't seem to be much faster.)
 5. Further part the individual wires using the xacto knife or flush cutter, to make them easier to wire to the jacks.
