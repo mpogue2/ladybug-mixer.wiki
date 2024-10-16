@@ -1,3 +1,29 @@
+# Welcome
+
+Thank you for purchasing the Ladybug LB-102 Portable Mixer!  The Ladybug LB-102 Mixer is an inexpensive (about $100), compact audio mixer, focused on the needs of beginning and intermediate square dance callers.  It works with all powered speakers (those that have a built-in amplifier). Add a dynamic microphone ($80), 2 XLR cables ($10 ea.), and an Alto TX308 powered speaker (350W, $120), to can provide high-quality sound for up to 4 squares for about $225.  Or, swap in an Alto TS408 (2000W peak, $250), and handle up to 8 squares for about $350.  One 9 volt battery provides power for months of dances, and the Ladybug’s small size makes it easy to carry.
+
+The entire design is under an [Open Source License](https://github.com/mpogue2/ladybug-mixer), so that anybody can modify it to fit their specific needs.
+
+# Specifications
+- 2 Music Inputs (1/8” stereo inputs), with input selector switch
+- 2 Combo Mic Inputs (Lo-Z XLR or Hi-Z Hilton™-compatible 1/4“ plug) 
+- Remote Volume Control Input (20KΩ Hilton™-compatible 1/8” plug)
+- Low-noise Balanced Mono Output (XLR male)
+- Separate Music (L) and Voice (R) out (1/8” stereo jack)
+  - Music-only for a monitor speaker, or use Voice-only for hearing assist
+- Uses a single 9V battery
+  - Amazon Basics Alkaline ($1.50): about 170 hours, OR
+  - Tenergy Lithium ($7.00): about 300 hours
+- Low noise: -80dBfs
+- Wide 3dB Bandwidth: Music 20Hz-20KHz, Voice 50Hz-20KHz
+- Small size: 6.9”W x 2.5”H x 3.75”D (175 x 65 x 95 mm) 
+- Light weight (with battery): 12.5oz (355g)
+- Open Source Hardware, Software, and Mechanical Design
+
+# Connection Example
+
+<img width="499" alt="image" src="https://github.com/user-attachments/assets/7a9601d6-f208-47b2-9b54-472583ce87da">
+
 # Precautions
 
 To ensure safe and proper use of your Ladybug LB-102 battery-powered audio mixer, please read and follow these precautions:
