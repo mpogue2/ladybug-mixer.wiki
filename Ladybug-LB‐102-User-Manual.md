@@ -67,3 +67,43 @@ This warranty gives you specific legal rights. You may also have other rights wh
 For warranty support and service, please contact:
 Mike Pogue
 mpogue at zenstarstudio.com
+
+# Troubleshooting
+
+## Power LED does not come on
+- Did you install a 9 volt Alkaline or Lithium battery?
+- Does the 9 volt battery have any charge left in it?
+
+## Power LED is blinking
+- The shorter the ON time of the blinking LED, the less charge remains in the battery.  When the battery is completely dead, the LED will go completely off.
+
+## No Sound
+- Did you turn on the Ladybug mixer?  The white LED should be ON.
+- Did you properly connect the music source (MUSIC 1 or MUSIC 2 jacks), and a microphone (COMBO JACK 1 or 2)?
+- Is the slide switch slid all the way to the left (MUSIC 1 is input) or to the right (MUSIC 2 is input)
+- Did you connect to the powered speaker with an XLR cable?
+- Did you turn on the powered speaker?
+- Did you turn the Main Volume up from zero on the powered speaker?
+- Can you hear the laptop playing music, when the 1/8" cable is NOT plugged into the laptop's audio OUT jack?
+- If you have a Remote Volume Control connected, is it plugged in all the way?  Is the control on the mic handle turned all the way clockwise (max volume position)?
+- Did you turn the MUSIC VOLUME control up from zero on the mixer?
+
+## Sound is faint, distorted, or noisy
+- Is the volume setting on your laptop set appropriately?
+- Is the volume too loud?  Try reducing the volume on your powered speaker.
+
+## The microphone sound isn't clear enough
+- Typical setting of the MIC TONE controls is between the 1 and 3 o'clock positions, which boosts treble frequencies and cuts bass frequencies.  NOTE: The 12 o'clock setting is flat (no change to treble or bass).
+
+## The music sound isn't clear enough
+- Adjust MUSIC BASS control downward, and TREBLE control upward.  Typical BASS and TREBLE positions might be around 10 o'clock and around 2 o'clock respectively.  You can also adjust the EQ controls on your laptop.
+
+## I get Music but not Voice, or vise versa, when connecting via the 1/8" jack in the back
+- The 1/8" rear jack puts music on the LEFT channel, and voice on the RIGHT channel.  This allows you to connect a hearing assist transmitter that transmits either Music or Voice or Both.  When connecting to a powered speaker like the Kustom PA-50, the Kustom's 1/8" input jack will mix the music and voice channels for you.
+
+## Audio hum
+- The Ladybug LB-102 Mixer itself produces essentially no noise or hum. If you have audible hum in your setup, it is usually caused by connecting two pieces of equipment thru the LB-102, where each piece of equipment is grounded to a different outlet.  A 3-pin to 2-pin "Ground Lift" adapter can sometimes help in these situations.  It often will eliminate hum if you plug all of your 120VAC-powered devices into the same outlet, so that they all use the same internal ground.
+
+## I'm left-handed, and the Remote Volume Control feels "backward" to me
+- Inside the LB-102 mixer, move jumper J1 from "OFF" (just hangs on 1 post) to "ON" (bridges the two posts).  This will reverse the direction of the Remote Volume Control for left-handed users.  NOTE: Jumper J2 doesn't do anything yet -- it's for future expansion.
+
