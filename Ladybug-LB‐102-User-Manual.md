@@ -130,6 +130,14 @@ mpogue at zenstarstudio.com
 ## Audio hum
 - The Ladybug LB-102 Mixer itself produces essentially no noise or hum. If you have audible hum in your setup, it is usually caused by connecting two pieces of equipment thru the LB-102, where each piece of equipment is grounded to a different outlet.  A 3-pin to 2-pin "Ground Lift" adapter can sometimes help in these situations.  It often will eliminate hum if you plug all of your 120VAC-powered devices into the same outlet, so that they all use the same internal ground.
 
+## The Music Volume is too high, compared to the Mic Volume
+- Turn down the volume on your laptop, to provide a better balance between Music and Vocals going into the Ladybug Mixer.  You might then need to increase the volume on your powered speaker.  A little experimentation will give you the best settings for all the volume controls working together (Laptop Audio Output Volume, Ladybug Mixer Music Volume, Ladybug Mixer Mic Volume, Powered Speaker Volume).
+
+## My Windows laptop going into MUSIC 1 is much louder than my Mac laptop going into MUSIC 2
+- Windows laptops do tend to have a much higher audio output compared to Mac laptops.  In this case, switching between MUSIC 1 and MUSIC 2 might result in an undesirable change of volume level.  The Ladybug LB-102 mixer doesn't have individual AUX IN Volume Control for each MUSIC IN jack like a Hilton(TM) MA-220 does.  With the LB-102, this kind of volume matching needs to be done using the individual laptop audio controls.  The Windows laptop generally needs to reduce overall audio output volume to level 3 or 4, and the Mac laptop needs to increase the audio output volume to about level 9.
+
+## I'm a Cuer, and I want to change the balance between the Left (Recorded Cues) and Right (Recorded Music) channels
+- The Ladybug LB-102 mixer doesn't have a "balance" control like a Hilton(TM) MA-220 does.  With the LB-102, this kind of balance needs to be done using the laptop's audio controls.
+
 ## I'm left-handed, and the Remote Volume Control feels "backward" to me
 - Inside the LB-102 mixer, move jumper J1 from "OFF" (just hangs on 1 post) to "ON" (bridges the two posts).  This will reverse the direction of the Remote Volume Control for left-handed users.  NOTE: Jumper J2 doesn't do anything yet -- it's for future expansion.
-
