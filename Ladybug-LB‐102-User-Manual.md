@@ -6,6 +6,7 @@ The entire design is under an [Open Source License](https://github.com/mpogue2/l
 - [Schematic](https://github.com/mpogue2/ladybug-mixer/blob/main/V4/SCH_mixer%20project%20v2.4_2024-08-26.pdf)
 - [PCB Layout (Gerber)](https://github.com/mpogue2/ladybug-mixer/blob/main/V4/Gerber_PCB2.4_2024-08-26.zip)
 - [PCB layout (image)](https://github.com/mpogue2/ladybug-mixer/blob/main/V4/Cuprum_Preview_V2.4.pdf)
+- [Mechanical enclosure](https://github.com/mpogue2/ladybug-mixer/tree/main/V3/Enclosure)
 
 # Specifications
 - 2 Music Inputs (1/8” stereo inputs), with input selector switch
