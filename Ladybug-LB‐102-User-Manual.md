@@ -27,6 +27,10 @@ The entire design is under an [Open Source License](https://github.com/mpogue2/l
 - Light weight (with battery): 12.5oz (355g)
 - Open Source Hardware, Software, and Mechanical Design
 
+# Controls and Functions
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/28a00449-1d86-4699-9fd5-765309ca65a4">
+
 # Connection Example
 
 <img width="499" alt="image" src="https://github.com/user-attachments/assets/7a9601d6-f208-47b2-9b54-472583ce87da">
