@@ -29,7 +29,9 @@ The entire design is under an [Open Source License](https://github.com/mpogue2/l
 
 # Controls and Functions
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/28a00449-1d86-4699-9fd5-765309ca65a4">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bad9df76-24bc-431f-a170-8ac8411dbd20">
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/a2ac37c7-27d5-40fe-980e-d461a84a7ef7">
 
 # Connection Example
 
