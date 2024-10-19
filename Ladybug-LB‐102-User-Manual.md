@@ -2,7 +2,11 @@
 
 <img width="50" alt="image" src="https://github.com/user-attachments/assets/6b2922ad-34b0-436e-b666-d08bb5959561">
 
-Thank you for purchasing the Ladybug LB-102 Portable Mixer!  The Ladybug LB-102 Mixer is an inexpensive (about $100), compact audio mixer, focused on the needs of beginning and intermediate square dance callers.  It works with all powered speakers (those that have a built-in amplifier). Add a dynamic microphone ($80), 2 XLR cables ($10 ea.), and an Alto TX308 powered speaker (350W, $120), to can provide high-quality sound for up to 4 squares for about $225.  Or, swap in an Alto TS408 (2000W peak, $250), and handle up to 8 squares for about $350.  One 9 volt battery provides power for months of dances, and the Ladybug’s small size makes it easy to carry.
+Thank you for purchasing the Ladybug LB-102 Portable Mixer!  
+
+The Ladybug LB-102 Mixer is an inexpensive compact audio mixer, focused on the needs of beginning and intermediate square dance callers.  It works with all powered speakers (those that have a built-in amplifier). Add a dynamic microphone, 2 XLR cables (one for microphone, one for balanced audio out), and an Alto TX308 powered speaker (350W), to provide high-quality sound for up to 4 squares.  Or, swap in an Alto TS408 (2000W peak), and handle up to 8-10 squares.  Many powered speakers can also be linked together with standard XLR cables, for even more high-quality sound output.
+
+One 9 volt battery powers the Ladybug LB-102 for months of dances, and the Ladybug’s small size makes it easy to carry.
 
 The entire design is under an [Open Source License](https://github.com/mpogue2/ladybug-mixer/blob/main/LICENSE.txt), so that anybody can modify it to fit their specific needs:
 - [Schematic](https://github.com/mpogue2/ladybug-mixer/blob/main/V4/SCH_mixer%20project%20v2.4_2024-08-26.pdf)
@@ -19,8 +23,8 @@ The entire design is under an [Open Source License](https://github.com/mpogue2/l
 - Separate Music (L) and Voice (R) out (1/8” stereo jack)
   - Music-only for a monitor speaker, or use Voice-only for hearing assist
 - Uses a single 9V battery
-  - Amazon Basics Alkaline ($1.50): about 170 hours, OR
-  - Tenergy Lithium ($7.00): about 300 hours
+  - Amazon Basics Alkaline ($1.50): about 100 hours, OR
+  - Tenergy Lithium ($7.00): about 200 hours
 - Low noise: -80dBfs
 - Wide 3dB Bandwidth: Music 20Hz-20KHz, Voice 50Hz-20KHz
 - Small size: 6.9”W x 2.5”H x 3.75”D (175 x 65 x 95 mm) 
@@ -28,6 +32,8 @@ The entire design is under an [Open Source License](https://github.com/mpogue2/l
 - Open Source Hardware, Software, and Mechanical Design
 
 # Controls and Connectors
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bdb7b070-38ea-4d4c-950f-089d87dc2198">
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/bad9df76-24bc-431f-a170-8ac8411dbd20">
 
