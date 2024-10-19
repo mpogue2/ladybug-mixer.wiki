@@ -158,5 +158,8 @@ mpogue at zenstarstudio.com
 ## I'm a Cuer, and I want to change the balance between the Left (Recorded Cues) and Right (Recorded Music) channels
 - The Ladybug LB-102 mixer doesn't have a "balance" control like a Hilton(TM) MA-220 does.  With the LB-102, this kind of balance needs to be done using the laptop's audio controls.
 
+## I don't get any voice output when I use a condenser microphone
+- Condenser mics require "phantom power", which the LB-102 does not provide.
+
 ## I'm left-handed, and the Remote Volume Control feels "backward" to me
 - Inside the LB-102 mixer, move jumper J1 from "OFF" (just hangs on 1 post) to "ON" (bridges the two posts).  This will reverse the direction of the Remote Volume Control for left-handed users.  NOTE: Jumper J2 doesn't do anything yet -- it's for future expansion.
