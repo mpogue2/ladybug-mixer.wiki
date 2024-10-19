@@ -4,7 +4,7 @@
 
 Thank you for purchasing the Ladybug LB-102 Portable Mixer!  
 
-The Ladybug LB-102 Mixer is an inexpensive compact audio mixer, focused on the needs of beginning and intermediate square dance callers.  It works with all powered speakers (those that have a built-in amplifier). Add a dynamic microphone, 2 XLR cables (one for microphone, one for balanced audio out), and an Alto TX308 powered speaker (350W), to provide high-quality sound for up to 4 squares.  Or, swap in an Alto TS408 (2000W peak), and handle up to 8-10 squares.  Many powered speakers can also be linked together with standard XLR cables, for even more high-quality sound output.
+The Ladybug LB-102 Mixer is an inexpensive compact audio mixer, focused on the needs of beginning and intermediate square dance callers.  It works with all powered speakers (those that have a built-in amplifier). Add a dynamic microphone, 2 XLR cables (one for microphone, one for balanced audio out), and an Alto TX308 powered speaker (350W), to provide high-quality sound for up to 4 squares.  Or, swap in an Alto TS408 (2000W peak), and handle up to 8-10 squares.  Many powered speakers can also be linked together with standard XLR cables, for even more high-quality sound output, at low cost.
 
 One 9 volt battery powers the Ladybug LB-102 for months of dances, and the Ladybug’s small size makes it easy to carry.
 
