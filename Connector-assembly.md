@@ -1,7 +1,10 @@
 ## Order of operations:
 
 1. **Balanced Output Jack**: pins 1/2/3 = Brown(GND)/Red(HOT)/Orange(COLD), 40mm flat cable, tin the PCB side, and insert RED/BROWN/ORANGE into PCB pins 1/2/3 respectively. 
-**(NOTE: NEED TO DOUBLE CHECK THIS.  In schematic on JST connector, GND is pin 1, HOT is pin 2, COLD is pin 3.  On XLR connector, Brown/pin 1 is GND, Red/pin 2 is HOT, Orange/pin 3 is COLD.  This suggests that JST pin 1 = GND --> BROWN, pin 2 = HOT --> ORANGE, pin 3 = COLOR --> RED.  This is different from the text that precedes this note, which I think was for V2.2 PCB.)**
+**(NOTE: DOUBLE CHECKING THIS.  
+In V2.4 schematic on JST connector, GND is pin 1, COLD is pin 2, HOT is pin 3.  
+On XLR connector, Brown/pin 1 is GND, Red/pin 2 is HOT, Orange/pin 3 is COLD.  
+This suggests that JST pin 1 = GND --> BROWN XLR, pin 2 = COLD --> ORANGE XLR, pin 3 = HOT --> RED XLR.  This is different from the text that precedes this note, which I think was for V2.2 PCB.  Correct order is BROWN/ORANGE/RED for pins 1/2/3 respectively.  New mini-PCB is correct.)**
 2. **Music/Voice Out**: pins 1/2/3 = Brown(GND/Sleeve)/Red(Tip)/Orange(Ring), 70mm flat cable, tin both ends, and insert ORANGE/RED/BROWN into PCB pins 1/2/3 respectively
 3. **Remote Volume Jack**: pins 1/2 = Black(GND)/White, 55mm flat cable, tin both ends, and insert BLACK/WHITE into PCB (BLACK on the LEFT)
 4. **XLR board**: 2 flat cables needed (one BROWN/RED/ORANGE, other YELLOW/GREEN/BLUE) each 50mm, time both ends, and insert one end into the CONNECTOR SIDE of the XLR board, other end into PCB Top Side.  It's a straight across mapping, no twists in the cables.
