@@ -1,7 +1,9 @@
 ## Order of operations:
 
 1. **Balanced Output Jack**: pins 1/2/3 = Brown(GND)/Red(HOT)/Orange(COLD), 40mm flat cable, tin the PCB side.
+
 V2.2 board: insert wires RED/BROWN/ORANGE into PCB pins 1/2/3 respectively. 
+
 V2.4 board: insert wires BROWN/ORANGE/RED into PCB pins 1/2/3 respectively.
  
 In the V2.4 schematic on JST connector, GND is pin 1, COLD is pin 2, HOT is pin 3.  
