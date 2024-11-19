@@ -1,10 +1,16 @@
 ## Order of operations:
 
-1. **Balanced Output Jack**: pins 1/2/3 = Brown(GND)/Red(HOT)/Orange(COLD), 40mm flat cable, tin the PCB side, and insert RED/BROWN/ORANGE into PCB pins 1/2/3 respectively. 
-**(NOTE: DOUBLE CHECKING THIS.  
-In V2.4 schematic on JST connector, GND is pin 1, COLD is pin 2, HOT is pin 3.  
+1. **Balanced Output Jack**: pins 1/2/3 = Brown(GND)/Red(HOT)/Orange(COLD), 40mm flat cable, tin the PCB side.
+V2.2 board: insert wires RED/BROWN/ORANGE into PCB pins 1/2/3 respectively. 
+V2.4 board: insert wires BROWN/ORANGE/RED into PCB pins 1/2/3 respectively.
+ 
+In the V2.4 schematic on JST connector, GND is pin 1, COLD is pin 2, HOT is pin 3.  
 On XLR connector, Brown/pin 1 is GND, Red/pin 2 is HOT, Orange/pin 3 is COLD.  
-This suggests that JST pin 1 = GND --> BROWN XLR, pin 2 = COLD --> ORANGE XLR, pin 3 = HOT --> RED XLR.  This is different from the text that precedes this note, which I think was for V2.2 PCB.  Correct order is BROWN/ORANGE/RED for pins 1/2/3 respectively.  New mini-PCB is correct.)**
+
+So, on the V2.4 board, JST pin 1 = GND --> BROWN on XLR, pin 2 = COLD --> ORANGE on XLR, pin 3 = HOT --> RED on XLR.  This is different from the earlier V2.2 board. Correct order for the V2.4 board is BROWN/ORANGE/RED for pins 1/2/3 respectively.  
+
+**To check this, ensure (with an ohmmeter) that pin 1 of the XLR Balanced Output connector is connected to ground (SLEEVE on the Remote Volume Control jack).**
+
 2. **Music/Voice Out**: pins 1/2/3 = Brown(GND/Sleeve)/Red(Tip)/Orange(Ring), 70mm flat cable, tin both ends, and insert ORANGE/RED/BROWN into PCB pins 1/2/3 respectively
 3. **Remote Volume Jack**: pins 1/2 = Black(GND)/White, 55mm flat cable, tin both ends, and insert BLACK/WHITE into PCB (BLACK on the LEFT)
 4. **XLR board**: 2 flat cables needed (one BROWN/RED/ORANGE, other YELLOW/GREEN/BLUE) each 50mm, time both ends, and insert one end into the CONNECTOR SIDE of the XLR board, other end into PCB Top Side.  It's a straight across mapping, no twists in the cables.
