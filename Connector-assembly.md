@@ -11,7 +11,7 @@ On XLR connector, Brown/pin 1 is GND, Red/pin 2 is HOT, Orange/pin 3 is COLD.
 
 So, on the V2.4 board, JST pin 1 = GND --> BROWN on XLR, pin 2 = COLD --> ORANGE on XLR, pin 3 = HOT --> RED on XLR.  This is different from the earlier V2.2 board. Correct order for the V2.4 board is BROWN/ORANGE/RED for pins 1/2/3 respectively.  
 
-**To check this, ensure (with an ohmmeter) that pin 1 of the XLR Balanced Output connector is connected to ground (SLEEVE on the Remote Volume Control jack).**
+**To check this, ensure (with an ohmmeter) that pin 1 (ground) of the XLR Balanced Output connector is connected to pin 1 (ground) on the XLR MIC IN connector.**
 
 2. **Music/Voice Out**: pins 1/2/3 = Brown(GND/Sleeve)/Red(Tip)/Orange(Ring), 70mm flat cable, tin both ends, and insert ORANGE/RED/BROWN into PCB pins 1/2/3 respectively
 3. **Remote Volume Jack**: pins 1/2 = Black(GND)/White, 55mm flat cable, tin both ends, and insert BLACK/WHITE into PCB (BLACK on the LEFT)
@@ -31,6 +31,26 @@ So, on the V2.4 board, JST pin 1 = GND --> BROWN on XLR, pin 2 = COLD --> ORANGE
 8. **Install black base**
    - Uses M2.5 screws
 9. **Test**
+
+## New Instructions for JST-PH2 strategy
+
+Because of long assembly times, I'm moving to tiny board with JST-PH 2.0 connectors on them.  Eventually, everything will be built in China, and assembled in the USA by just plugging cable together (very little soldering).
+
+In the short term, I'm experimenting with small PCB's (about 35 cents each) to act as easy-to-solder-to boards.  These have JST-PH 2.0mm connectors on them (2-pin and 3-pin) to allow them to mate with JST-PH 2.0 connectors on the main board (which is already designed for these).  Removing them was a cost savings measure, but it came at the price of a LOT of hand-soldering, which I'm now going to eliminate by putting the connectors back in, and doing the hand-soldering in China.  Overall, the cost will be lower, because the time-to-assemble will be more like 15 minutes than the current 3 hours.
+
+Temporary instructions for soldering these in the US (later on, only the switch will be soldered on in the US):
+1. **Music 1/2 jacks and DPDT Switch**: 
+    - cut off 2x5 header block using flush cutters.  Be careful to first cut a 2x6 block, and then carefully remove the extra 2 pins and black plastic.
+    - hand solder to the PCB, but ONLY pins 1,3,5
+    - remove pins 2,4 (leave the black plastic there)
+    - solder on the JST-PH 2.0 3-pin socket (be careful of which side!)
+    - solder on the 2 * 3.5mm jacks (other side!)
+    - cut DPDT switch pins down to the right length and bend tips slightly in
+    - insert DPDT onto pins 1,3,5
+    - mount into fixture with 2 3.5mm jack nuts, and 2 M2 screws
+    - solder 6 pins on the DPDT switch
+    - remove nuts and pins
+    - DONE.
 
 ## HINTS:
 1. Use a cutting tool (flush cutter or xacto knife) to separate the ribbon cable into 3-wire (Brown/Red/Orange, Yellow/Green/Blue) and 2-wire (Black/White) sections.
