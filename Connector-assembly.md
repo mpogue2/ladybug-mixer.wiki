@@ -58,3 +58,9 @@ Temporary instructions for soldering these in the US (later on, only the switch 
 3. An xacto knife or razor blade can be used to score each end of each short cable (both sides).  However, a small nail clipper works well, too, and it scores both sides at the same time, without cutting the stranded wire inside.  Then, use a pliers (with horizontal grooves on the jaws to get a good grip, not the smooth-jawed kind) to pull the insulation straight off the end.  In my experience, this gives a very clean insulation break on each end of each of the wires.
 4. Tin, if desired.  (NOTE: I've stopped doing any tinning at all, because it doesn't seem to be much faster.)
 5. Further part the individual wires using the xacto knife or flush cutter, to make them easier to wire to the jacks.
+
+## TOOLS NEEDED FOR ASSEMBLY:
+    - XLR connector special Neutrik screws (6): medium philips
+    - DPDT switch M2 screws (2): 1.3mm hex (very small)
+    - 3.5mm jacks (4): 10mm deep socket
+    - Battery box M2.5 screws: TBD
