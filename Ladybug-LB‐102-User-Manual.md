@@ -65,6 +65,7 @@ To ensure safe and proper use of your Ladybug LB-102 battery-powered audio mixer
 
 ## Audio Levels
 - Start with all volume controls at their lowest setting and gradually increase to avoid sudden loud noises.
+- The Balanced XLR output connection must go ONLY to a balanced LINE LEVEL input connection (say, on a powered speaker).  Do NOT connect an XLR cable from the Ladybug Line-Level XLR output to an XLR MICROPHONE-level input (Bose users, I'm talking to you!).  The mic level expected on the MIC-input is on the order of 2 MILLI-volts, while the Ladybug's XLR output is on the order of 1-2 volts (a factor of 500X - 1000X too high!).  Bose users should connect the 1/8" Music L/Voice R jack on the Ladybug (Line-level) to the Bose's Line-level input (either 1/8" or 1/4" stereo jack).
 
 ## Interference
 - Keep the mixer away from devices that may cause electromagnetic interference, such as mobile phones or wireless transmitters.
