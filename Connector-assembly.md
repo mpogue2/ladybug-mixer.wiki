@@ -11,6 +11,8 @@ On XLR connector, Brown/pin 1 is GND, Red/pin 2 is HOT, Orange/pin 3 is COLD.
 
 So, on the V2.4 board, JST pin 1 = GND --> BROWN on XLR, pin 2 = COLD --> ORANGE on XLR, pin 3 = HOT --> RED on XLR.  This is different from the earlier V2.2 board. Correct order for the V2.4 board is BROWN/ORANGE/RED for pins 1/2/3 respectively.  
 
+NOTE: On early 2.4 boards, the wiring was accidentally wired for V2.2.  It should be JST pin 1 (Red) --> XLR pin 1 (GND), JST pin 2 (Brown) --> XLR pin 3 (COLD), JST pin 3 (orange) --> XLR pin 2 (HOT).  So, from left to right viewed from the back, on the board it's JST pins 1/2/3 = red/brown/orange, and since we're moving just the XLR side of the wires, XLR 1/3/2 = red/brown/orange (all 3 wires move). This only affected a couple of devices.  The correct wiring is L-to-R on JST connects to L-to-R on rear of XLR.
+
 **To check this, ensure (with an ohmmeter) that pin 1 (ground) of the XLR Balanced Output connector is connected to pin 1 (ground) on the XLR MIC IN connector.**
 
 2. **Music/Voice Out**: pins 1/2/3 = Brown(GND/Sleeve)/Red(Tip)/Orange(Ring), 70mm flat cable, tin both ends, and insert ORANGE/RED/BROWN into PCB pins 1/2/3 respectively
